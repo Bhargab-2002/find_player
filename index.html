@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cricket Players</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Find Your Player</h1>
+    <input type="text" id="search" placeholder="Type a name…" autocomplete="off" />
+  </header>
+
+  <main id="grid"></main>
+
+  <!-- Modal -->
+  <div id="overlay" class="hidden">
+    <div id="modal">
+      <button id="close">✕</button>
+      <img id="m-img" src="" alt="" />
+      <div id="m-body">
+        <span id="m-flag"></span>
+        <h2 id="m-name"></h2>
+        <span id="m-role"></span>
+        <p id="m-bio"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
